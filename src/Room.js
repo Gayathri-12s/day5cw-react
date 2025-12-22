@@ -1,5 +1,5 @@
 import React, { useState} from 'react';
-import LightSwitch from './LightSwitch';
+import LightSwitch from './LightSwitch';   // DAY 3CW
 
 function Room(){
     const [isLightOn, setIsLightOn] = useState(false);
